@@ -1,4 +1,4 @@
-# WC2026 — FIFA World Cup Historical Match Data (1930–2022)
+# FIFA World Cup Historical Match Data (1930–2022)
 
 Scraped historical FIFA World Cup match data from Wikipedia, covering every tournament from **1930 to 2022**.
 
@@ -16,7 +16,7 @@ The dataset includes fixtures, results, and team information (home & away) for a
 | Column | Description |
 |--------|-------------|
 | `Year` | World Cup year |
-| `Home Team` | Home / first-listed team |
+| `Home Team` | Home / first listed team |
 | `Score` | Final score (includes a.e.t. where applicable) |
 | `Away Team` | Away / second-listed team |
 
@@ -79,7 +79,7 @@ pip install pandas requests beautifulsoup4 lxml
 python main.py
 ```
 
-This will re-scrape all tournaments and overwrite `world_cup_matches_1930_2022.csv`.
+This will re scrape all tournaments and overwrite `world_cup_matches_1930_2022.csv`.
 
 > **Note:** The CSV files are already included, so you can use the data directly without running the scraper.
 
@@ -93,7 +93,7 @@ This will re-scrape all tournaments and overwrite `world_cup_matches_1930_2022.c
 
 ## License
 
-This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
+This project is licensed under the **MIT License** see the [LICENSE](LICENSE) file for details.
 
 ---
 
