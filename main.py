@@ -18,7 +18,6 @@
 # dict_football = { 'home':home, 'score':score, 'away':away}
 # df_football = pd.DataFrame(dict_football)
 # df_football['year'] = 2014
-#
 # df_football.to_csv('fifa_worldcup_historical_data.csv', index=False)
 
 
